@@ -297,7 +297,7 @@ Xpm="0 0 1 0"
 [_polygon]
 Type=0x13
 ;GRMN_TYPE: Large Manmade Areas/GENERIC_MANMADE/Other or generic manmade area, such as a building/Non NT
-String=Building
+String=Man made area
 ExtendedLabels=N
 Xpm="0 0 1 0"
 "1 c #B9B9B9"
