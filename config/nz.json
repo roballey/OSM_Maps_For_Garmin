@@ -2,7 +2,7 @@
 {
 	"downloads": [
 		{
-			"dl": "https://download.geofabrik.de/australia-oceania/new-zealand-latest.osm.pbf",
+			"dl": "https://download.geofabrik.de/australia-oceania/new-zealand/new-zealand-latest.osm.pbf",
 			"pbf": "oceania_nz.pbf"
 		}
 	],
